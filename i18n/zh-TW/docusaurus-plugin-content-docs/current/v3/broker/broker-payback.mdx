@@ -34,7 +34,7 @@ GET `/private/v1/broker/payback`
 | > uid | string | 直客 UID。 |
 | > category | string | 產品類型，為 `spot`、`linear` 或 `inverse`。 |
 | > coin | string | 返現幣種。 |
-| > rate | string | 返現比例，以百分數字串表示。例如 `"20"` 表示 20%。 |
+| > payback_rate | string | 返現比例，以百分數字串表示。例如 `"20"` 表示 20%。 |
 | > amount | string | 該筆訂單的計算返現金額，以回傳幣種的十進位字串表示。 |
 | > order_id | string | 交易訂單 ID。 |
 | > fee | string | 這筆明細所對應成交的交易手續費合計，以回傳幣種的十進位字串表示。 |
@@ -101,7 +101,7 @@ print(response.json())
         "uid": "12345678",
         "category": "linear",
         "coin": "USDT",
-        "rate": "20",
+        "payback_rate": "20",
         "amount": "0.2",
         "order_id": "00000000-0000-4000-8000-000000000001",
         "fee": "1",
