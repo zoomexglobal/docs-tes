@@ -34,7 +34,7 @@ The following fields are in `result`.
 | > uid | string | Direct customer UID. |
 | > category | string | Product type. One of `spot`, `linear`, and `inverse`. |
 | > coin | string | Cashback coin. |
-| > rate | string | Cashback rate as a percentage. For example, `"20"` means 20%. |
+| > payback_rate | string | Payback rate as a percentage. For example, `"20"` means 20%. |
 | > amount | string | Calculated order cashback amount as a decimal string in the returned coin. |
 | > order_id | string | Trading order ID. |
 | > fee | string | Sum of the trading fees for the fills associated with the record, as a decimal string in the returned coin. |
@@ -101,7 +101,7 @@ print(response.json())
         "uid": "12345678",
         "category": "linear",
         "coin": "USDT",
-        "rate": "20",
+        "payback_rate": "20",
         "amount": "0.2",
         "order_id": "00000000-0000-4000-8000-000000000001",
         "fee": "1",
